@@ -1,0 +1,6 @@
+# Zuia kuendesha script yoyote ya PHP ndani ya uploads/ (mtu asiweze
+# kupakia shell script). Whitelist ya extensions kwenye api/functions.php
+# tayari inazuia hili lisitokee, hii ni ugumu wa ziada tu.
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|pht)$">
+  Require all denied
+</FilesMatch>

@@ -1,0 +1,15 @@
+# Kishola Developer Hub
+#
+# Faili hili SI la lazima kwa mfumo kufanya kazi — routing ya API
+# inafanywa na PHP yenyewe (PATH_INFO), sio na .htaccess/mod_rewrite.
+# Ukiwa XAMPP na .htaccess haifanyi kazi (AllowOverride None), mfumo
+# bado utafanya kazi kikamilifu; ondoa faili hili bila wasiwasi.
+#
+# Kilichobaki hapa ni ugumu wa ziada wa usalama tu (hiari).
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Ruhusu Authorization header kufika PHP kwenye baadhi ya usanidi wa FastCGI.
+  RewriteCond %{HTTP:Authorization} .
+  RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+</IfModule>
